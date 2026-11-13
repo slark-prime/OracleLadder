@@ -186,9 +186,12 @@ To run the full diagnostic on your own model, see `code/decomposer/pipeline/core
 
 ## Installation
 
-⭐ Cloning the repo? Please consider giving it a star first. It takes one click and helps others find the benchmark.
+⭐ Cloning the repo? Please consider giving it a star first. It takes one command and helps others find the benchmark.
 
 ```bash
+# Star the repo (needs the GitHub CLI, `gh auth login`)
+gh api -X PUT /user/starred/slark-prime/OracleLadder
+
 git clone https://github.com/slark-prime/OracleLadder.git
 cd OracleLadder
 
